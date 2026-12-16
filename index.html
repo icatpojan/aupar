@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luthfi – Personal Portfolio | M. Luthfi Aufar Razaq</title>
+    <meta
+      name="description"
+      content="Portofolio pribadi M. Luthfi Aufar Razaq, mahasiswa Sistem Informasi Fakultas Ilmu Komputer Universitas Pamulang. Menampilkan profil, keahlian, proyek, dan informasi kontak."
+    />
+    <meta
+      name="keywords"
+      content="Luthfi Personal Portfolio, M. Luthfi Aufar Razaq, portofolio pribadi, Sistem Informasi, Universitas Pamulang"
+    />
+    <meta name="author" content="M. Luthfi Aufar Razaq" />
+    <meta property="og:title" content="Luthfi – Personal Portfolio | M. Luthfi Aufar Razaq" />
+    <meta
+      property="og:description"
+      content="Website portofolio pribadi M. Luthfi Aufar Razaq — Profil, keahlian, karya proyek, dan kontak."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/public/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#beranda">Lewati ke konten utama</a>
+
+    <!-- Header & Navigasi Utama -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#beranda" class="brand" aria-label="Beranda Luthfi Personal Portfolio">
+          <span class="brand-mark" aria-hidden="true">L</span>
+          <span class="brand-text">Luthfi<span class="brand-dot">.</span></span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-controls="primaryNav"
+          aria-expanded="false"
+          aria-label="Buka menu navigasi"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="primary-nav" id="primaryNav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+            <li><a href="#tentang" class="nav-link">Tentang Saya</a></li>
+            <li><a href="#keahlian" class="nav-link">Keahlian</a></li>
+            <li><a href="#proyek" class="nav-link">Proyek</a></li>
+            <li><a href="#kontak" class="nav-link nav-cta">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. Beranda (Hero) -->
+      <section id="beranda" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-badge">Portofolio Pribadi • Sistem Informasi</p>
+            <h1 class="hero-title">
+              Halo, saya <span class="text-navy">M. Luthfi Aufar Razaq</span>
+            </h1>
+            <p class="hero-subtitle">
+              Mahasiswa Program Studi Sistem Informasi (S-1), Fakultas Ilmu Komputer,
+              Universitas Pamulang. Berfokus pada perancangan antarmuka web yang
+              terstruktur, pengembangan aplikasi sederhana, dan analisis sistem informasi.
+            </p>
+            <div class="hero-actions">
+              <a href="#proyek" class="btn btn-primary">Lihat Portofolio</a>
+              <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Ringkasan identitas pemilik">
+            <div class="hero-card-header">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Identitas Akademik</span>
+            </div>
+            <dl class="identity-list">
+              <div class="identity-item">
+                <dt>Nama Lengkap</dt>
+                <dd>M. Luthfi Aufar Razaq</dd>
+              </div>
+              <div class="identity-item">
+                <dt>NIM</dt>
+                <dd>211011750039</dd>
+              </div>
+              <div class="identity-item">
+                <dt>Program Studi</dt>
+                <dd>Sistem Informasi – S-1</dd>
+              </div>
+              <div class="identity-item">
+                <dt>Institusi</dt>
+                <dd>Universitas Pamulang</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2. Tentang Saya (About) -->
+      <section id="tentang" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Tentang Saya</p>
+            <h2 class="section-title">Profil Singkat &amp; Latar Belakang</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-media">
+              <img
+                src="/assets/img/profile-avatar.svg"
+                alt="Foto profil ilustrasi M. Luthfi Aufar Razaq mahasiswa Sistem Informasi Universitas Pamulang"
+                width="320"
+                height="320"
+                class="profile-img"
+              />
+            </div>
+
+            <div class="about-body">
+              <p class="lead-text">
+                Saya adalah mahasiswa S-1 Sistem Informasi di Fakultas Ilmu Komputer,
+                Universitas Pamulang yang tertarik pada pengembangan website yang bersih,
+                mudah digunakan, dan responsif di berbagai perangkat.
+              </p>
+              <p class="body-text">
+                Melalui portofolio pribadi ini, saya menyajikan informasi profil,
+                kompetensi teknis, serta hasil karya yang telah maupun sedang
+                dikembangkan agar dosen, rekan akademik, maupun calon mitra kerja dapat
+                mengenal kemampuan saya secara ringkas dan terstruktur.
+              </p>
+
+              <div class="bio-cards">
+                <div class="bio-card">
+                  <h3>Pendidikan</h3>
+                  <p class="bio-primary">S-1 Sistem Informasi</p>
+                  <p class="bio-secondary">Fakultas Ilmu Komputer, Universitas Pamulang</p>
+                </div>
+                <div class="bio-card">
+                  <h3>Fokus Minat</h3>
+                  <p class="bio-primary">Web &amp; Sistem Informasi</p>
+                  <p class="bio-secondary">UI Minimalis, Frontend Dasar, &amp; Basis Data</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Keahlian (Skills) -->
+      <section id="keahlian" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Keahlian</p>
+            <h2 class="section-title">Kompetensi &amp; Perangkat yang Digunakan</h2>
+            <p class="section-desc">
+              Kumpulan kemampuan dasar hingga menengah dalam pengembangan web dan
+              pengelolaan sistem informasi.
+            </p>
+          </div>
+
+          <div class="skills-grid" id="skillsGrid" aria-live="polite">
+            <!-- Dirender dinamis oleh assets/js/main.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Proyek / Portofolio (Projects) -->
+      <section id="proyek" class="section section-alt">
+        <div class="container">
+          <div class="section-header section-header-row">
+            <div>
+              <p class="section-eyebrow">Proyek &amp; Portofolio</p>
+              <h2 class="section-title">Karya Terpilih</h2>
+              <p class="section-desc">
+                Ringkasan proyek beserta peran dan teknologi yang digunakan. Klik tombol
+                detail untuk melihat informasi lengkap setiap karya.
+              </p>
+            </div>
+
+            <div class="filter-group" role="group" aria-label="Filter kategori proyek">
+              <button type="button" class="filter-btn active" data-filter="semua">
+                Semua
+              </button>
+              <button type="button" class="filter-btn" data-filter="web">
+                Website
+              </button>
+              <button type="button" class="filter-btn" data-filter="sistem">
+                Sistem Informasi
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid" aria-live="polite">
+            <!-- Dirender dinamis oleh assets/js/main.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Kontak (Contact) -->
+      <section id="kontak" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-eyebrow">Kontak</p>
+            <h2 class="section-title">Mari Terhubung</h2>
+            <p class="section-desc">
+              Silakan hubungi saya untuk diskusi akademik, kolaborasi proyek, maupun
+              keperluan profesional lainnya.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="contact-card">
+                <h3>Informasi Komunikasi</h3>
+                <ul class="contact-list">
+                  <li>
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:luthfi.aufar@example.com" class="contact-value">
+                      luthfi.aufar@example.com
+                    </a>
+                  </li>
+                  <li>
+                    <span class="contact-label">Lokasi</span>
+                    <span class="contact-value">Tangerang Selatan, Banten</span>
+                  </li>
+                  <li>
+                    <span class="contact-label">Kampus</span>
+                    <span class="contact-value">Universitas Pamulang</span>
+                  </li>
+                </ul>
+
+                <div class="social-links">
+                  <a
+                    href="https://github.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-pill"
+                  >
+                    GitHub
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-pill"
+                  >
+                    LinkedIn
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName">Nama Lengkap</label>
+                  <input
+                    type="text"
+                    id="senderName"
+                    name="name"
+                    placeholder="Masukkan nama Anda"
+                    required
+                    autocomplete="name"
+                  />
+                  <span class="field-error" id="errorName" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail">Alamat Email</label>
+                  <input
+                    type="email"
+                    id="senderEmail"
+                    name="email"
+                    placeholder="nama@email.com"
+                    required
+                    autocomplete="email"
+                  />
+                  <span class="field-error" id="errorEmail" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="senderSubject">Subjek</label>
+                <input
+                  type="text"
+                  id="senderSubject"
+                  name="subject"
+                  placeholder="Contoh: Kolaborasi Proyek / Pertanyaan"
+                  required
+                />
+                <span class="field-error" id="errorSubject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="senderMessage">Pesan</label>
+                <textarea
+                  id="senderMessage"
+                  name="message"
+                  rows="4"
+                  placeholder="Tulis pesan Anda di sini..."
+                  required
+                ></textarea>
+                <span class="field-error" id="errorMessage" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+              </div>
+
+              <div
+                class="form-feedback"
+                id="formFeedback"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <p class="footer-name">M. Luthfi Aufar Razaq</p>
+          <p class="footer-copy">
+            &copy; <span id="currentYear">2026</span> Luthfi – Personal Portfolio. Hak
+            cipta dilindungi.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navigasi footer">
+          <a href="#beranda">Beranda</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#keahlian">Keahlian</a>
+          <a href="#proyek">Proyek</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Modal Detail Proyek -->
+    <div
+      class="modal-backdrop"
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      hidden
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <p class="modal-category" id="modalCategory"></p>
+            <h3 class="modal-title" id="modalTitle"></h3>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            id="modalClose"
+            aria-label="Tutup detail proyek"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-summary" id="modalSummary"></p>
+          <div class="modal-meta">
+            <p><strong>Peran:</strong> <span id="modalRole"></span></p>
+            <p><strong>Tahun:</strong> <span id="modalYear"></span></p>
+          </div>
+          <div class="modal-section">
+            <h4>Fitur &amp; Kontribusi</h4>
+            <ul class="modal-highlights" id="modalHighlights"></ul>
+          </div>
+          <div class="modal-section">
+            <h4>Teknologi</h4>
+            <div class="tag-list" id="modalTech"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" id="modalCloseBtn">Tutup</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/assets/js/main.js" defer></script>
+  </body>
+</html>
